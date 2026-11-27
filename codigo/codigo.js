@@ -176,6 +176,7 @@ function startgame() {
     unirsealjuego()
 }
 
+//Unirse al juego (cambiar localhost por la ip del dispositivo servidor)
 function unirsealjuego() {
     fetch("http://localhost:8080/unirse")
         .then(function (res){

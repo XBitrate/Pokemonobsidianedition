@@ -42,8 +42,6 @@ let indexataquejugador
 let indexataqueenemigo
 let victoriasjugador = 0
 let victoriaspc = 0
-let vidaspokemonjugador = 3
-let vidaspokemonenemigo = 3
 let lienzo = mapa.getContext("2d")
 let intervalo
 let backgroundmapa = new Image()
@@ -110,7 +108,7 @@ floracorn.ataques.push(
 )
 
 pyrolynx.ataques.push(
-    { nombre: "🔥", id: "botonfuego" },
+    { nombre: "🔥", id: "boton-fuego" },
     { nombre: "🔥", id: "boton-fuego" },
     { nombre: "🔥", id: "boton-fuego" },
     { nombre: "💧", id: "boton-agua" },

@@ -132,7 +132,7 @@ floracornpc.ataques.push(
 )
 
 pyrolynxpc.ataques.push(
-    { nombre: "🔥", id: "botonfuego" },
+    { nombre: "🔥", id: "boton-fuego" },
     { nombre: "🔥", id: "boton-fuego" },
     { nombre: "🔥", id: "boton-fuego" },
     { nombre: "💧", id: "boton-agua" },
@@ -164,12 +164,12 @@ function startgame() {
         `
     contenedortarjetas.innerHTML += opcionpokemon
 
-     inputFloracorn = document.getElementById("Floracorn")
-     inputPyrolynx = document.getElementById("Pyrolynx")
-     inputAquanix = document.getElementById("Aquanix")
+    inputFloracorn = document.getElementById("Floracorn")
+    inputPyrolynx = document.getElementById("Pyrolynx")
+    inputAquanix = document.getElementById("Aquanix")
     })
     BotonPokemon.addEventListener("click", seleccionarPokemon)
-  
+
     botonreiniciar.addEventListener("click", reiniciarjuego)
     sectionreiniciar.style.display = "none"
 

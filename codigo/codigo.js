@@ -84,7 +84,6 @@ class Pokemon {
             this.alto,
         )
     }
-
 }
 
 let floracorn = new Pokemon("Floracorn", "./assets/pokemon1.png", 5 , "./assets/pokemon1cara.png")
@@ -482,7 +481,6 @@ function colisiones(enemigo) {
     sectionseleccionarataque.style.display = "flex"
     sectionmapa.style.display = "none"
     seleccionarpokemonpc(enemigo)
-
 }
 
 window.addEventListener("load", startgame) 

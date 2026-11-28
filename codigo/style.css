@@ -191,8 +191,6 @@ input:checked + label{
     align-items: center;
 }
 
-
-
 /*Compatibilidad con celular*/
 
 @media (max-width: 360px) {
